@@ -7,8 +7,27 @@ body {
 
 header {
   background-color: #8b0000;
+  background-image: url("sb_food_jirokei-281x300.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: #fff;
   padding: 20px;
+
+  /* 画像を薄く見せるため */
+  position: relative;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background-color: rgba(139, 0, 0, 0.75); /* 赤＋透過 */
+  z-index: 0;
 }
 
 header h1 {
