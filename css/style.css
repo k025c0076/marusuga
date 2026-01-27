@@ -194,7 +194,7 @@ footer {
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url("images/ramen1.jpg"); /* 使いたい画像に変更 */
+  background-image: url(images/sb_food_jirokei-281x300.jpg); 
   background-size: cover;
   background-position: center;
   filter: brightness(0.35); /* 画像を暗くして文字を目立たせる */
