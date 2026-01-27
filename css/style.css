@@ -126,3 +126,83 @@ footer {
   padding: 10px;
   margin-top: 40px;
 }
+
+.access-page {
+  text-align: center;
+}
+
+.access-page .shop-info {
+  margin: 40px auto;
+  padding: 30px 50px;
+  font-size: 1.2em;
+  line-height: 2;
+}
+
+.section {
+  margin-bottom: 60px;
+}
+
+.section h3 {
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 1.1em;
+  line-height: 1.8;
+}
+
+.commitment {
+  margin-bottom: 30px;
+}
+
+.commitment h4 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.info-summary {
+  text-align: center;
+  border: 2px solid #333;
+  padding: 30px;
+  background-color: #fff;
+}
+
+.menu-intro {
+  margin-bottom: 30px;
+  font-size: 1.1em;
+  line-height: 1.8;
+}
+
+.menu-category {
+  margin-bottom: 50px;
+}
+
+.menu-category h3 {
+  border-bottom: 2px solid #8b0000;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1em;
+}
+
+.menu-list li {
+  margin-bottom: 15px;
+}
+
+.menu-detail {
+  font-size: 0.95em;
+  color: #555;
+  margin-left: 15px;
+}
+
+.note {
+  font-size: 0.9em;
+  color: #333;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
